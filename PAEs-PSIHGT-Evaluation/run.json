@@ -1,0 +1,210 @@
+{
+  "plot_font": "Times New Roman Bold",
+  "plot_settings": {
+    "dpi": 600,
+    "formats": [
+      "pdf",
+      "png"
+    ],
+    "transparent": false,
+    "pad": 0.14,
+    "base": 14,
+    "title": 14,
+    "label": 14,
+    "tick": 14,
+    "legend": 14,
+    "cell": 14,
+    "metric": 14,
+    "cv_size": 50,
+    "ext_size": 80,
+    "fig1_legend": 14,
+    "fig1_legend_dot": 7,
+    "fig1_target": 14,
+    "fig1_method": 14,
+    "fig1_title": 14,
+    "target_subscript": true,
+    "ad_cell": 14,
+    "bee_xlabel": 14,
+    "bee_xtick": 14,
+    "note": 14,
+    "decimal": 3,
+    "title_pad": 10,
+    "label_pad": 5,
+    "ink": "#000000",
+    "axis": "#000000",
+    "grid": "#DDE7EC",
+    "grid_lw": 0.5,
+    "axis_lw": 1.8,
+    "cv": "#216B9B",
+    "ext": "#CB5026",
+    "cv_marker": "o",
+    "ext_marker": "D",
+    "cv_alpha": 0.8,
+    "ext_alpha": 0.98,
+    "edge": "white",
+    "edge_lw": 0.55,
+    "point_legend": true,
+    "fit": "oof",
+    "fit_color": "#183C57",
+    "fit_lw": 1.7,
+    "fit_style": "-",
+    "identity": true,
+    "identity_color": "#85929E",
+    "identity_style": "--",
+    "identity_lw": 1.25,
+    "best_box": false,
+    "show_grid": false,
+    "show_axes": true,
+    "heatmap_frame": false,
+    "metric_xy": [
+      0.035,
+      0.97
+    ],
+    "metric_spacing": 1.25,
+    "model_size": [
+      14.2,
+      8.0
+    ],
+    "model_layout": {
+      "left": 0.08,
+      "right": 0.98,
+      "top": 0.94,
+      "bottom": 0.13,
+      "wspace": 0.2,
+      "hspace": 0.3
+    },
+    "compare_colors": [
+      "#F1F7FA",
+      "#1D5D81"
+    ],
+    "selected": "#D84C18",
+    "box_lw": 2,
+    "ad_size": [
+      12.2,
+      5.9
+    ],
+    "ad_layout": {
+      "wspace": 0.33,
+      "left": 0.08,
+      "right": 0.98,
+      "top": 0.88,
+      "bottom": 0.205
+    },
+    "ad_widths": [
+      1,
+      1.25
+    ],
+    "ad_fill": "#EFF6FA",
+    "ad_line": "#536676",
+    "ad_lw": 1.25,
+    "ad_style": "--",
+    "ad_colors": [
+      "#ECF6FA",
+      "#225E85"
+    ],
+    "ad_out": "#AE411F",
+    "ad_point": 29,
+    "ad_offset": 0.12,
+    "ad_jitter": 0.075,
+    "export_singles": true,
+    "pair_preview": true,
+    "pair_title": true,
+    "panel_title": false,
+    "panel_size": [
+      6.0,
+      3.8
+    ],
+    "pair_title_xy": [
+      0.028,
+      0.952
+    ],
+    "pair_title_size": 14,
+    "ring_center": [
+      0.49,
+      0.49
+    ],
+    "ring_diameter": 2.3,
+    "ring_width": 0.73,
+    "ring_hole": 0.53,
+    "ring_track": "#DFE9EE",
+    "ring_label_gap": 0.16,
+    "ring_name_size": 12,
+    "ring_number_size": 14,
+    "ring_center_size": 14,
+    "ring_center_text": "Mean\n|SHAP|",
+    "bar_digits": 4,
+    "percent_digits": 1,
+    "shap_palette": [
+      "#235680",
+      "#247E91",
+      "#3CA998",
+      "#E3AD50",
+      "#DE744D",
+      "#B34362",
+      "#775D9B",
+      "#687D50"
+    ],
+    "bee_rect": [
+      0.218,
+      0.19,
+      0.647,
+      0.69
+    ],
+    "shap_label": 11.5,
+    "shap_gradient": [
+      "#2166AC",
+      "#59A8D4",
+      "#CFD9E7",
+      "#E47B74",
+      "#B21846"
+    ],
+    "shap_dot": 26,
+    "shap_alpha": 0.92,
+    "swarm_limit": 0.36,
+    "colorbar_width": 0.015,
+    "colorbar_gap": 0.025,
+    "all_dependencies": false,
+    "dep_bounds": [
+      0.18,
+      0.95
+    ],
+    "panel_vertical": [
+      0.2,
+      0.87
+    ],
+    "dep_size": 44,
+    "dep_color": "#1C7191",
+    "dep_marker": "o",
+    "dep_alpha": 0.85,
+    "zero_color": "#697F8B",
+    "zero_style": "--",
+    "zero_lw": 1.05
+  },
+  "shap_background": "35 training molecules",
+  "exact_max": 10,
+  "permutations": 128,
+  "seed": 179,
+  "folds": 5,
+  "ad_k": 5,
+  "ad_quantile": 0.95,
+  "selection": "min pooled RMSE_CV",
+  "python": "3.11.3",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.1",
+    "scipy": "1.16.0",
+    "sklearn": "1.7.0",
+    "xgboost": "3.0.4",
+    "joblib": "1.5.1",
+    "matplotlib": "3.10.3"
+  },
+  "sha256": {
+    "PAE_screen_V2\\SNT.csv": "69d6bf78c125cc764c6cb5dc3d5be9914661bc286c9e7fefe535cbe59ac365c2",
+    "PAE_screen_V2\\SMEM.csv": "40aa3d00b311fcd5d4c5d00f80f244d02e4171e9a7a2d3af3cf92f2cd743ea9b",
+    "PAE_screen_V2\\SED.csv": "4cdd57e152ed76efcfea2febf3fe3ae7c51ad05131b52acea862a5a94e3b1027",
+    "PAE_screen_V2\\SBMP.csv": "57f8c935ea6a2e6aec4dc131e2b997bf1beaaa2e4afa1223c58480f64b62e1a1",
+    "PAE_screen_V2\\STMP.csv": "b1e0ec55959fdf425f919deeb2fcc648cb3598dd2c99bb5bcec24c5dd0c066d0",
+    "PAE_screen_V2\\selected.csv": "9d6a20a8c038187c67b58061f5a000a3da2f551db7220409e7da89c4e4414834",
+    "9PAEs_Unique_Descriptors.csv": "d8aa150faa41073631b92c90dee87002c009c52762eb63260231f58490530981"
+  }
+}
